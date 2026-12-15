@@ -1,1 +1,1 @@
-# cpp-learning-log
+# c-learning-log
